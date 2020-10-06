@@ -1,6 +1,6 @@
 # MVP List
 
-FullstackProject, a YouTube clone, is a video application that allows users to upload searchable videos that can be liked and commented on by other users.
+FullstackProject, a YouTube clone, is a video application that allows users to upload videos that can be liked and commented upon by other users.
 
 ### 1. Hosting on Heroku (10/13/2020)
 

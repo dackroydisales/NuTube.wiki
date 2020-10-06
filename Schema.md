@@ -30,7 +30,7 @@
 - `uploader_id` references `users`
 - index on `uploader_id`
 
-## `likes\dislikes`
+## `likes_plus_dislikes`
 
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |

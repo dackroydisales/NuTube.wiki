@@ -21,13 +21,14 @@
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |
 | `id`         |  integer  | not null, primary key          |
-| `title`      |  string   | not null                       |
+| `title`      |  string   | not null, indexed, unique      |
 | `video`      |  string   | not null                       |
 | `uploader_id`|  integer  | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 - `uploader_id` references `users`
+- index on `title, unique: true`
 - index on `uploader_id`
 
 ## `likes_plus_dislikes`

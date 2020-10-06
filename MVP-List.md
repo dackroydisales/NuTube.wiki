@@ -8,7 +8,7 @@ FullstackProject, a YouTube clone, is a video application that allows users to u
 
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
-   * Users can't use certain features without logging in (uploading videos, likes, and comments)
+   * Users can't use certain features without logging in (uploading videos, likes, etc.)
 
 ### 3. Video Upload and Playback (10/16/2020, 2 days)
 
@@ -25,7 +25,7 @@ FullstackProject, a YouTube clone, is a video application that allows users to u
    * Logged-in users can comment on videos
    * Users can view comments (even if not logged in)
 
-### 6. Search Videos (10/22/2020, 1 day)
+### 6. Search Videos BONUS (10/22/2020, 1 day)
 
    * Users can search for videos through text and receive results of videos whose titles match the search text
 

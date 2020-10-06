@@ -35,7 +35,7 @@ If time permits, I will add the following features:
 
 ### 8. BONUS Number of plays(10/24/2020, 1 day)
 
-   * The number of plays for each video is saved and displayed alongside each video
+   * The number of plays (page visits) for each video is saved and displayed alongside each video
 
 ### 9. BONUS Likes/dislikes for comments (10/25/2020, 1 day)
 

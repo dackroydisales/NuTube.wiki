@@ -61,6 +61,3 @@
 
 - `user_id` references `users`
 - `video_id` references `videos`
-- index on `[:video_id, :user_id], unique: true`
-
-// We don't need a separate index for `video_id` or `user_id` because the first index adds it for us.

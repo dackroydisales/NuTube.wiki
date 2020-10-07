@@ -35,13 +35,13 @@
         id: 1,
         user_id: 25,
         video_id: 2,
-        comment_txt: "This isn't funny"
+        comment_txt: "this isn't funny"
       },
       2: {
         id: 2,
         user_id: 11,
         video_id: 2,
-        comment_txt: "Dr. Raymond Stantz: I couldn't help it. It just popped in there."
+        comment_txt: "\"I couldn't help it. It just popped in there.\""
       },
 
     },

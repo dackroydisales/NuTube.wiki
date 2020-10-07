@@ -16,7 +16,7 @@
       3: {
         id: 3,
         body: "history of the entire world, i guess",
-        authorId: 11,
+        uploaderId: 11,
       }
     },
     users: {

@@ -35,7 +35,7 @@
         id: 1,
         user_id: 25,
         video_id: 2,
-        comment_txt: "this isn't funny"
+        comment_txt: "I've never heard of this movie before - looks amazing!"
       },
       2: {
         id: 2,

@@ -30,6 +30,21 @@
         imgUrl: "https://i.ytimg.com/vi/oHg5SJYRHA0/hqdefault.jpg"
       }
     },
+    comments: {
+      1: {
+        id: 1,
+        user_id: 25,
+        video_id: 2,
+        comment_txt: "This isn't funny"
+      },
+      2: {
+        id: 2,
+        user_id: 11,
+        video_id: 2,
+        comment_txt: "Dr. Raymond Stantz: I couldn't help it. It just popped in there. Dr. Peter Venkman: [angrily] What? WHAT "just popped in there?" Dr. Raymond Stantz: I... I... I tried to think... Dr. Egon Spengler: LOOK!"
+      },
+
+    },
   },
   ui: {
     loading: true/false

@@ -36,7 +36,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    videoForm: ["Please fill out all fields"],
+    videoForm: ["Please fill out all fields", "Video title taken! Please create a new title"],
   },
   session: { currentUserId: 11 }
 }

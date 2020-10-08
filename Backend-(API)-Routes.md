@@ -22,6 +22,6 @@
 
 ### `comments`
 + `POST /api/videos/:video_id/comment` - post a comment
-+ `DELETE /api/videos/:video_id/likes` - delete a comment
++ `DELETE /api/videos/:video_id/comment/:comment_id` - delete a comment
 
 Note: comments does not include a `GET` route because we will have these routes render the `api/videos/show.json.jbuilder` view. See [Sample State](Sample-State).

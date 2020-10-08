@@ -3,13 +3,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 + `/`
   + `Splash`
+     + `videoIndex`
+         + `videoIndexItem`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
-  + `videoIndex`
-     + `videoIndexItem`
 + `/videos/new`
   + `videoForm`
 + `/videos/:videoId`

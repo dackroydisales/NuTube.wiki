@@ -7,7 +7,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/videos`
++ `/feed`
   + `videoIndex`
      + `videoIndexItem`
 + `/videos/new`

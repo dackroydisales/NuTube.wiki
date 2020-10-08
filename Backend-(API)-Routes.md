@@ -16,7 +16,7 @@
 ### `videos`
 + `GET /api/videos` - returns the 8 most recently uploaded videos
 + `GET /api/video/:id` - returns video
-+ `POST /api/video` - creates a video
++ `POST /api/video` - create a video
 + `PATCH /api/video/:id` - edit a video
 + `DELETE /api/video/:id` - remove a video
 

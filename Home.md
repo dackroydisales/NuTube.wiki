@@ -5,3 +5,5 @@ MVP List - [link](https://github.com/dackroydisales/FullstackProject/wiki/MVP-Li
 Sample State - [link](https://github.com/dackroydisales/FullstackProject/wiki/Sample-State)
 
 Schema - [link](https://github.com/dackroydisales/FullstackProject/wiki/Schema)
+
+Frontend Routes - [link](https://github.com/dackroydisales/FullstackProject/wiki/Frontend-Routes)
